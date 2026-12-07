@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se utilizar esta coleção, cite o volume correspondente."
+title: "Cadernos de Metodologia Científica em Computação — Volume 1"
+type: book
+version: "1.0"
+date-released: "2026"
+authors:
+  - family-names: "Alves"
+    given-names: "Tavvs Micael"
+editors:
+  - family-names: "Alves"
+    given-names: "Tavvs Micael"
+publisher: "Publicação acadêmica independente"
+institution: "Instituto Federal Goiano — Campus Rio Verde"
+repository-code: "https://github.com/tavvsalves/cadernos-metodologia-cientifica"
+url: "https://github.com/tavvsalves/cadernos-metodologia-cientifica"
+abstract: >
+  Coletânea técnico-científica de ensino com trabalhos desenvolvidos em
+  Metodologia Científica para Ciência da Computação. Os capítulos do Volume 1
+  serão disponibilizados após autorização editorial dos respectivos coautores.
+license: "All rights reserved pending author agreements"
