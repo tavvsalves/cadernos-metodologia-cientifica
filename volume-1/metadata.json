@@ -1,0 +1,18 @@
+{
+  "series": "Cadernos de Metodologia Científica",
+  "volume_title": "Cadernos de Metodologia Científica em Computação",
+  "volume": 1,
+  "issue": 1,
+  "version": "1.0",
+  "year": 2026,
+  "editor": "Tavvs Micael Alves",
+  "affiliation": "Instituto Federal Goiano — Campus Rio Verde",
+  "publication_status": "pre-publication",
+  "repository": "https://github.com/tavvsalves/cadernos-metodologia-cientifica",
+  "amazon_url": null,
+  "asin": null,
+  "isbn_ebook": null,
+  "isbn_print": null,
+  "rights": "All rights reserved pending author agreements",
+  "public_release_condition": "Written authorization from chapter coauthors and completion of institutional/ethical review."
+}
