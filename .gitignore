@@ -1,0 +1,11 @@
+# arquivos locais / temporários
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# termos, contratos e documentos pessoais nunca devem ser versionados
+private/
+authorizations/
+contracts/
+academic-records/
